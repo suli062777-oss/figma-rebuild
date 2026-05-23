@@ -1,0 +1,14 @@
+{
+  "name": "figma-rebuild",
+  "displayName": "Figma Rebuild",
+  "description": "Rebuild reference images into editable, high-fidelity Figma files.",
+  "topics": [
+    "figma",
+    "codex-skill",
+    "design-systems",
+    "ui-design",
+    "image-to-figma",
+    "design-reconstruction"
+  ],
+  "visibility": "public"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma Rebuild"
+  short_description: "Rebuild images as editable Figma designs."
+  default_prompt: "Use $figma-rebuild to turn this reference image into an editable high-fidelity Figma design."
